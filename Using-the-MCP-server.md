@@ -95,6 +95,6 @@ itself is `lore-master-engine pages build --out DIR` or the
   `--workspace` and outside a folder. Pass `--workspace`, or start it from the folder.
 - **A file you expect is missing from `preview_tree`.** It is outside the `roots`, matched by
   `excludes` or `ignore`, or ignored by a `.gitignore` while `skipGitignored` is on. See
-  [Configuration](README.md#configuration--lore-masteryaml).
+  Configuration.
 - **The server is not listed in VS Code.** Update the extension and VS Code: MCP server
   registration needs a recent VS Code release.

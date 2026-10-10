@@ -2,6 +2,7 @@
   - [A documentation agent that follows the LoreMaster structure](A-documentation-agent-that-follows-the-LoreMaster-structure)
   - [ADR: One Go engine, thin editor shells](ADR-One-Go-engine-thin-editor-shells)
   - [ADR: Vertical feature slices, in Go and TypeScript](ADR-Vertical-feature-slices-in-Go-and-TypeScript)
+  - [Choosing what goes where](Choosing-what-goes-where)
   - [Command line](Command-line)
   - [Confluence editions: the facts the design rests on](Confluence-editions-the-facts-the-design-rests-on)
   - [Confluence tenant for recorded fixtures](Confluence-tenant-for-recorded-fixtures)

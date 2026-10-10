@@ -5,6 +5,8 @@ Start here, then dive into the architecture decisions.
 ## Using it
 
 - [Getting started](Getting-started-syncing-a-workspace-to-Confluence) — install, connect, and run your first sync.
+- [Choosing what goes where](Choosing-what-goes-where) — send some pages to Pages, some to
+  Confluence and some to the wiki, with exclude and include lists.
 - [GitHub wiki](Publishing-to-a-GitHub-wiki) — publish the Markdown as the repository's wiki pages, beside
   or instead of a Pages site.
 - [Generators](Generators-pages-written-from-your-projects-artifacts) — pages written from your test reports (and later source docs),
@@ -30,5 +32,5 @@ Start here, then dive into the architecture decisions.
 - [Confluence tenant for recorded fixtures](Confluence-tenant-for-recorded-fixtures) — the
   credentials and setup for recording the #29/#30 fixtures.
 
-See also the project [`README.md`](README.md), [`ROADMAP.md`](ROADMAP.md), and
-[`CLAUDE.md`](CLAUDE.md) at the repository root.
+See also the project `README.md`, `ROADMAP.md`, and
+`CLAUDE.md` at the repository root.
